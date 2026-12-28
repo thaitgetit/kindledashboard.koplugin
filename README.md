@@ -23,27 +23,27 @@ Designed with **travelers and cross-border setups in mind**: works out of the bo
 
 - **Zero-Dependency Out-of-the-Box UI:** Renders using KOReader's built-in system monospace font (`cfont`)—no custom fonts required for the plugin itself.
 - **Travel-First & Zero-API-Key Design:** No accounts, tokens, or rate-limit keys needed—connect to any hotel/cafe Wi-Fi or mobile hotspot and get instant local weather, synced time, and live market quotes anywhere in the world.
-- **Universal Cross-Device Title:** Neutral **`E-Ink Dashboard Pro`** name in KOReader menus and Gesture Manager while preserving `kindledashboard.koplugin` folder compatibility.
-- **Bilingual Interface (`EN` / `RU`):** Defaults to English on first launch; switchable on the fly in `[ SYSTEM SETTINGS ]` (**tap the clock** to open) without restarting KOReader, including localized dates and automatic city name translation (`Rawai` ↔ `Равай`).
+- **Universal Cross-Device UI:** Neutral **`E-Ink Dashboard Pro`** title in KOReader menus and Gesture Manager while preserving `kindledashboard.koplugin` folder compatibility.
+- **Bilingual Interface (`EN` / `RU`):** Defaults to English on first launch; switchable on the fly in `[ SYSTEM SETTINGS ]` (**tap the clock** to open) via **`LANGUAGE: EN / RU`** without restarting KOReader, including localized dates and automatic city name translation (`Rawai` ↔ `Равай`).
 - **11-Frame 8-Bit Arcade Boot Splash:** Pixel-assembly animation paired with a synchronized 24-segment quarter-shaded DOS progress bar, left-to-right light wave across the quote, 3-step terminal cascade transition, and an in-settings **`PLAY INTRO SPLASH`** preview button.
-- **Dual Quarter-Shaded DOS Progress Bars:** 24-block **Life** progress bar (`DD.MM.YYYY` birth date input) + toggleable **Year / Day** progress bar (`SECOND BAR: YEAR / DAY` option or horizontal swipe).
+- **Dual Quarter-Shaded DOS Progress Bars:** 24-block **Life** progress bar (`DD.MM.YYYY` birth date input via **`BIRTH DATE & LIFE SPAN`**) + toggleable **Year / Day** progress bar (`SECOND BAR: YEAR / DAY` option or horizontal swipe).
 - **Multi-Market Data Sources & Regional Fallbacks:**
-  - **Geolocation & Weather:** Automatic IP geolocation (`ip-api.com`), reverse geocoding from manual `lat,lon` coordinates via OpenStreetMap Nominatim (useful behind VPNs), and live weather from Open-Meteo.
+  - **Geolocation & Weather:** Automatic IP geolocation (`ip-api.com`), reverse geocoding from manual `lat,lon` coordinates (`CITY / COORDS`) via OpenStreetMap Nominatim (useful behind VPNs), and live weather from Open-Meteo.
   - **Crypto Spot (Binance + Bybit Fallback):** Uses keyless `data-api.binance.vision` (`binance:BTCUSDT`) with automatic fallback to `api.bybit.com` when traveling in regions where Binance is restricted.
   - **Stocks, ETFs, Indices & FX:** Real-time/intraday quotes via Yahoo Finance (`AAPL`, `GLD`, `^GSPC`, `CNYRUB=X`, `USDTHB=X`).
   - **MOEX ISS (`moex:` prefix):** Supports Russian stocks, indices, and OFZ bonds (`moex:SBER`, `moex:IMOEX`, `moex:SU26238RMFS4`). *Note: free unauthenticated MOEX ISS quotes carry a standard 15-minute exchange delay.*
 - **Smart Battery, Sleep & E-Ink Care:**
   - **Real-Time Sync (`os.time()`):** Automatic 30-minute sync checks plus wake-up screen redraw and 4.0s delayed network sync on device resume.
-  - **Auto Wi-Fi Cycling:** Optional automatic Wi-Fi wake for sync and shutoff 5 seconds after completion.
+  - **Auto Wi-Fi Cycling (`AUTO WI-FI (OFF AFTER)`):** Optional automatic Wi-Fi wake for sync and shutoff 5 seconds after completion.
   - **Low-Battery Guard:** Pauses background network sync when battery drops below `15%`.
-  - **Night Mode (`23:00–07:00`):** Sets frontlight to `0`, pauses background network activity with a clear `Night pause · HH:MM` footer status (manual tap sync remains active), and restores brightness at `07:00`.
+  - **Night Mode (`NIGHT MODE (23-07)`):** Sets frontlight to `0`, pauses background network activity with a clear `Night pause · HH:MM` footer status (manual tap sync remains active), and restores brightness at `07:00`.
   - **Anti-Ghosting & Clock Sync:** Forces a full E-Ink refresh every 30 minutes and synchronizes system/hardware clocks via HTTP `Date` headers when crossing timezones or when drift exceeds 45 seconds.
 
 ---
 
 ## Customizing Tickers & Ready-to-Use Templates
 
-To edit your watchlist: **tap the clock** → select **`EDIT TICKERS`** → enter comma-separated items using the format `TICKER|Display Label` (the `|Label` part is optional and keeps long symbols clean on E-Ink).
+To edit your watchlist: **tap the clock** → select **`TICKERS (|ALIAS)`** (tap **`TICKER FORMATS HELP`** right below it for an in-app cheat sheet) → enter comma-separated items using the format `TICKER|Alias` (the `|Alias` part is optional and replaces long symbols with clean short names on E-Ink).
 
 | Market / Source | Format | Example with Alias | Platform Notes |
 | :--- | :--- | :--- | :--- |
