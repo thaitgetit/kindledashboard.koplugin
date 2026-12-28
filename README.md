@@ -111,6 +111,21 @@ While **E-Ink Dashboard Pro** requires zero external fonts to run, adding the fo
 
 ---
 
+## Support the Project
+
+If **E-Ink Dashboard Pro** is useful on your E-Ink device or travels, you can support ongoing development with a tip in **USDC** or **USDT** (low-fee networks **Base**, **Arbitrum**, **Polygon**, or **Optimism**):
+
+- **EVM Address (`Base` / `Arbitrum` / `Polygon` / `Optimism`):**
+  ```text
+  0x25cF2b9D989B0cAe2735F46ff5e2fE3150cF6e21
+  ```
+
+<p align="center">
+  <img src="assets/donate-qr.png" alt="EVM Donation QR Code" width="180" />
+</p>
+
+---
+
 ## License
 
 Released under the [MIT License](LICENSE).

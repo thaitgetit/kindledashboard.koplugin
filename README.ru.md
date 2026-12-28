@@ -111,6 +111,21 @@
 
 ---
 
+## Поддержать проект
+
+Если **E-Ink Dashboard Pro** оказался полезен на вашем устройстве или в путешествиях, вы можете поддержать развитие проекта переводом в **USDC** или **USDT** (сети с минимальной комиссией **Base**, **Arbitrum**, **Polygon** или **Optimism**):
+
+- **EVM-адрес (`Base` / `Arbitrum` / `Polygon` / `Optimism`):**
+  ```text
+  0x25cF2b9D989B0cAe2735F46ff5e2fE3150cF6e21
+  ```
+
+<p align="center">
+  <img src="assets/donate-qr.png" alt="QR-код для поддержки проекта" width="180" />
+</p>
+
+---
+
 ## Лицензия
 
 Распространяется по [лицензии MIT](LICENSE).
