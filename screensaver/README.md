@@ -8,5 +8,7 @@ Ready-to-use 8-bit E-Ink wallpapers sized for Kindle Paperwhite 11th Gen (`1236�
 | `screensaver-bubble-1236x1648.png` | `screensaver-1236x1648.png` |
 
 ## How to Use
-1. Copy the desired `.png` file into `koreader/screensavers/` on your device.
-2. In KOReader, open **Gear → Screen → Sleep screen → Wallpaper → Show custom image on sleep screen** and select the folder.
+1. Copy the desired `.png` file into `/mnt/us/screensavers/` (or `/mnt/us/koreader/screensavers/`) on your device.
+2. In KOReader, open **Gear → Screen → Sleep screen → Wallpaper → Show custom image on sleep screen**.
+3. Long-press the `/mnt/us/screensavers/` folder and tap **Choose** to cycle through all `screensaver*.png` images automatically, or tap a single `.png` file directly to keep one static wallpaper.
+4. *(Tip)* KOReader hides system folders like `/mnt/us/koreader/` by default — placing your folder directly inside `/mnt/us/` (the USB root directory) keeps it immediately visible without enabling **Show hidden files**. If it doesn't work, reboot — old rule.
