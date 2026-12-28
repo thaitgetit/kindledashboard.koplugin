@@ -21,7 +21,7 @@ Designed with **travelers and cross-border setups in mind**: works out of the bo
 
 ## Key Features (`v2.3.1`)
 
-- **Always-On Desk Display Mode (Prevents Idle Auto-Sleep):** Suspends KOReader's inactivity standby timer (`preventStandby`) while the dashboard is open, turning any spare or daily e-reader into a 24/7 desk monitor without manual wake-ups (hardware power button and magnetic sleep covers still put the device to sleep normally; standard idle sleep is restored on `[Close]`).
+- **Always-On Desk Display Mode (Prevents Idle Auto-Sleep):** Suspends KOReader's inactivity standby timer while the dashboard is open, turning any spare or daily e-reader into a 24/7 desk monitor without manual wake-ups (hardware power button and magnetic sleep covers still put the device to sleep normally; standard idle sleep is restored on `[Close]`).
 - **Zero-Dependency Out-of-the-Box UI:** Renders using KOReader's built-in system monospace font (`cfont`)—no custom fonts required for the plugin itself.
 - **Travel-First & Zero-API-Key Design:** No accounts, tokens, or rate-limit keys needed—connect to any hotel/cafe Wi-Fi or mobile hotspot and get instant local weather, synced time, and live market quotes anywhere in the world.
 - **Universal Cross-Device UI:** Neutral **`E-Ink Dashboard Pro`** title in KOReader menus and Gesture Manager while preserving `kindledashboard.koplugin` folder compatibility.
