@@ -1,7 +1,7 @@
 local _ = require("gettext")
 return {
     name = "kindledashboard",
-    fullname = _("Kindle Dashboard Pro"),
-    description = _("Bilingual (EN/RU) E-Ink desk dashboard for KOReader with IP geolocation, Open-Meteo weather, keyless market quotes (Binance with Bybit fallback, Yahoo Finance, MOEX), Life/Year progress bar, Gesture Manager support, smart Wi-Fi power saving, and HTTP clock sync."),
-    version = "2.3.0",
+    fullname = _("E-Ink Dashboard Pro"),
+    description = _([[Full-screen 8-bit E-Ink desk clock, weather station, financial & crypto ticker, and Life/Year/Day progress tracker for KOReader.]]),
+    version = "2.3.1",
 }
