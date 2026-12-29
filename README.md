@@ -108,7 +108,7 @@ While **E-Ink Dashboard Pro** requires zero external fonts to run, adding the fo
 ## Tested Hardware & Compatibility
 
 - **Verified On:** Kindle Paperwhite 11th Gen (`PW5`, firmware `>=5.16.3` hard-float).
-- **Compatible With:** Any E-Ink reader running KOReader (Kindle, Kobo, PocketBook, Onyx Boox, Tolino, Android E-Ink) across `6"` to `10.3"` displays in both portrait and landscape modes.
+- **Compatible With:** Any **touchscreen** E-Ink reader running KOReader (Kindle, Kobo, PocketBook, Onyx Boox, Tolino, Android E-Ink) across `6"` to `10.3"` displays in both portrait and landscape modes.
 
 ---
 
